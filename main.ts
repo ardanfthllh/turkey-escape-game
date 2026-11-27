@@ -10,6 +10,9 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
+// Gate: 4 screenshots max, each a real render of the game (1280x800 JPEG,
+// each under 256 KiB); game/ is plain static files under 48 MiB in all;
+// main.ts copies game/ and screenshots/ to /output and writes dossier.json.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
